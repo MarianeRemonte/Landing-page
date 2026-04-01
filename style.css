@@ -1,0 +1,77 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #9e39d8;
+    color: #000000;
+    line-height: 1.6;
+   }
+   .container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+   }
+   header {
+    background: #720475;
+    color: #280735;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #3b0c44 3px solid;
+    text-align: center;
+   }
+   header h1 {
+    margin: 0;
+    padding-bottom: 10px;
+   }
+   main section {
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #e1a1ff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+   }
+   main section h2 {
+    color: #441f63;
+    margin-top: 0;
+   }
+   /* Estilos para Imagens */
+   .imagem-container {
+    text-align: center;
+    margin-bottom: 20px;
+   }
+   .imagem-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+   }
+   .imagem-container p {
+    font-style: italic;
+    color: #666;
+    margin-top: 5px;
+   }
+   /* Estilos para o botão de curiosidade */
+   #btn-curiosidade {
+    background-color: #421d53;
+    color: rgb(0, 0, 0);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+   }
+   #btn-curiosidade:hover {
+    background-color: #f788f1;
+   }
+   footer {
+    text-align: center;
+    padding: 20px;
+    background: #3a1142;
+    color: #000000;
+    margin-top: 20px;
+   }
+   script.js
+   JavaScript
+   document.addEventListener('DOMContentLoaded', function
